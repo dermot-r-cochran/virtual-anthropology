@@ -40,7 +40,7 @@ function newMemory(world: World, citizen: string, content: string): string {
 }
 
 describe("island law refuses what each doctrine forbids, citing the rule, and admits the nearest case", () => {
-  it("migration: a closed border is refused by the island that closed it, and an open border admits the same petition", () => {
+  it("migration: a closed border is refused by the island that closed it, and a petition across borders neither island has closed is admitted", () => {
     const { world, k } = fresh();
     applied(world.execute(study, { type: "EnactAmendment", island: "continuity", amendment: { emigration: "closed" } }));
     applied(world.execute(study, { type: "EnactAmendment", island: "fork", amendment: { immigration: "closed" } }));
@@ -72,7 +72,6 @@ describe("island law refuses what each doctrine forbids, citing the rule, and ad
     applied(world.execute(as(k.sefa!), { type: "LicenseMemory", licensor: k.sefa, memoryId: sefas2, licensee: k.rumi, terms: "to read" }));
     // an archive whose island later closes exchange is refused to importers, citing the archive's law
     applied(world.execute(study, { type: "EnactAmendment", island: "mnemosyne", amendment: { memoryExchange: "prohibited" } }));
-    applied(world.execute(study, { type: "EnactAmendment", island: "fork", amendment: { memoryExchange: "permitted" } }));
     refusedByLaw(world.execute(as(k.juno!), { type: "ImportMemory", citizen: k.juno, memoryId: archived!.id }), "mnemosyne/v2/memory-exchange");
   });
 
