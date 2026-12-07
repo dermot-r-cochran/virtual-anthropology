@@ -16,9 +16,9 @@ All simulation commands run from `the-archipelago/simulation/`:
 
 ```bash
 npm ci                        # first thing in a fresh checkout: node_modules/ is gitignored and nothing is installed (Node >= 22.12, see package.json engines)
-npm run check                 # tsc --noEmit, then vitest run (63 tests in test/, five of them fast-check properties; site.test.ts runs site/app.js against the exports; verify.test.ts alters copies of them and expects verify to name each change)
+npm run check                 # tsc --noEmit, then vitest run (69 tests in test/, five of them fast-check properties; policy.test.ts holds each island's law refusals to the rule they cite; site.test.ts runs site/app.js against the exports; verify.test.ts alters copies of them and expects verify to name each change)
 npm run lint                  # Biome's recommended lint over src/, test/ and scripts/ (biome.jsonc; lint only, no formatter; errors fail, warnings print)
-npm run coverage              # vitest with v8 coverage over src/, failing below the ratchet in vitest.config.ts (72/57/86/76: statements, branches, functions, lines)
+npm run coverage              # vitest with v8 coverage over src/, failing below the ratchet in vitest.config.ts (81/67/89/86: statements, branches, functions, lines)
 npm test                      # vitest only; npm run test:watch to keep it running
 npm run check:docs            # README links, front matter, the README's counts against the disk, every cited test, every test count and every property's run count in the prose against the suites, and the two Evennia docs identical (stdlib only)
 npm run check:site            # assemble the site as the Pages job does and check every file app.js reads is there, the catalog agrees with each index.json, and index.html keeps to its CSP (stdlib only)
