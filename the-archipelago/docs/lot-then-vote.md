@@ -15,7 +15,9 @@ other.
 A chamber whose **candidates are drawn by lot** and whose **members are then
 elected from that pool by ordinary vote**. The draw is stratified and
 redrawn to quota; service is voluntary with opt-outs, paid and protected; the
-draw is vetted. Sitting members may stand again under renewal rules that keep
+draw is vetted. The Voting crate is not that ordinary vote ready made: under
+Ireland's PR-STV a candidate can win only one seat, while the crate can give
+one candidate several. Sitting members may stand again under renewal rules that keep
 experience in the chamber without promising any person a path (the author's
 decisions, 6 October 2026):
 
